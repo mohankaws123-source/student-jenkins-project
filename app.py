@@ -15,3 +15,4 @@ if __name__ == "__main__":
     print("Second Number:", num2)
     print("Multiplication Result:", result)
 
+print("Automatic Jenkins Poll SCM Test")
